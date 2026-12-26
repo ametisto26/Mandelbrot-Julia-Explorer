@@ -21,3 +21,7 @@ Thumbs.db
 
 # Images
 images/ignore/
+
+# Scala / Metals
+.metals/
+.bloop/
